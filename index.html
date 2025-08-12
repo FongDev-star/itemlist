@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>DOM | Final Project</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <header class="main-header">
+      <h1 class="header-title">Item Lister</h1>
+      <input
+        type="text"
+        class="form"
+        id="filter"
+        placeholder="Search Items..." />
+    </header>
+
+    <div class="container">
+      <div class="main">
+        <h2 class="title">Add Item</h2>
+        <form class="add-form">
+          <input type="text" class="form-control" id="item" />
+          <input type="submit" value="Submit" class="form-control btn" />
+        </form>
+        <h2 class="title">Items</h2>
+        <ul id="items" class="list-group">
+          <li class="list-group-item">
+            Item 1<button class="delete-btn">X</button>
+          </li>
+          <li class="list-group-item">
+            Item 2<button class="delete-btn">X</button>
+          </li>
+          <li class="list-group-item">
+            Item 3<button class="delete-btn">X</button>
+          </li>
+          <li class="list-group-item">
+            Item 4<button class="delete-btn">X</button>
+          </li>
+        </ul>
+      </div>
+    </div>
+
+    <script src="main.js"></script>
+  </body>
+</html>
